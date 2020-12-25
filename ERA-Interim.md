@@ -8,15 +8,16 @@ This document describes the use of ERA-Interim data to run the MPTRAC model.
 
 # Download of ERA-Interim data
 
-* The first step is to download the ERA-Interim data from [ECMWF's data archive](https://apps.ecmwf.int/datasets/data/interim-full-daily)
+* The first step is to download the ERA-Interim data from [ECMWF's data archive](https://apps.ecmwf.int/datasets/data/interim-full-daily).
 * It is recommended to download data in grib file format at 0.75°x0.75° horizontal resolution, on all 60 model levels, and at 6-hourly time intervals.
 * At a minimum, MPTRAC needs temperature (T), zonal wind (U), meridional wind (V), and vertical velocity (OMEGA). Additionally, specific humidity (Q), ozone (O3), cloud liquid water content (CLWC), and cloud ice water content (CIWC) may be needed for some applications.
 * It is also necessary to download the surface pressure (PS or LNSP) and the geopotential height at the surface (Z).
 
 # Interpolation from model levels to pressure levels
 
-* The second step is to interpolate the ERA-Interim data from model levels to pressure levels and to convert from grib to netCDF file format.
-* The script below has been used to prepare ERA-Interim files for MPTRAC:
+* The second step is to interpolate the ERA-Interim data from model levels to pressure levels. Here, a set of target pressure levels needs to be selected. It is recommended to use a set of 60 pressure levels that matches the vertical sampling of the model level data (as defined by a fixed surface pressure of 1013.25 hPa and [ECMWF's a and b level coefficients](https://www.ecmwf.int/en/forecasts/documentation-and-support/60-model-levels)).
+* In this step the CDO tools sould also be used to convert from grib to netCDF file format.
+* The script below has been used to prepare ERA-Interim netCDF files for MPTRAC:
 
 ```
 #!/bin/bash
