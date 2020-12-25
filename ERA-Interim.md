@@ -1,13 +1,21 @@
 This document describes the use of ERA-Interim data to run the MPTRAC model.
 
+# ERA-Interim data
+
+* ERA-Interim is a global atmospheric reanalysis that is available from 1 January 1979 to 31 August 2019. It has been superseded by the ERA5 reanalysis.
+* The data assimilation system used to produce ERA-Interim is based on a 2006 release of the IFS (Cy31r2). The system includes a 4-dimensional variational analysis (4D-Var) with a 12-hour analysis window. The spatial resolution of the data set is approximately 80 km (T255 spectral) on 60 levels in the vertical from the surface up to 0.1 hPa. 
+* For a detailed documentation of the ERA-Interim Archive  see Berrisford et al. (2011). An open-access journal article describing the ERA-Interim reanalysis is available from the Quarterly Journal of the Royal Meteorological Society. Additional details of the modelling and data assimilation system used to produce ERA-Interim can be found in the IFS documentation Cy31r1.
+
 # Download of ERA-Interim data
 
-* The first step is to download the ERA-Interim data from ECMWF's data archive.
+* The first step is to download the ERA-Interim data from [ECMWF's data archive](https://apps.ecmwf.int/datasets/data/interim-full-daily)
+* It is recommended to download data in grib file format at 0.75°x0.75° horizontal resolution, on all 60 model levels, and at 6-hourly time intervals.
+* At a minimum, MPTRAC needs temperature (T), zonal wind (U), meridional wind (V), and vertical velocity (OMEGA). Additionally, specific humidity (Q), ozone (O3), cloud liquid water content (CLWC), and cloud ice water content (CIWC) may be needed for some applications.
+* It is also necessary to download the surface pressure (PS or LNSP) and the geopotential height at the surface (Z).
 
 # Interpolation from model levels to pressure levels
 
 * The second step is to interpolate the ERA-Interim data from model levels to pressure levels and to convert from grib to netCDF file format.
-
 * The script below has been used to prepare ERA-Interim files for MPTRAC:
 
 ```
