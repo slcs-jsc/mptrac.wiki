@@ -5,37 +5,39 @@
 - Profilers use a wide variety of techniques to collect data, including hardware interrupts, code instrumentation, instruction set simulation, operating system hooks, and performance counters. Profilers are used in the performance engineering process.
 - See [Wikipedia web site](https://en.wikipedia.org/wiki/Profiling_(computer_programming)) for general information on profiling.
 
-# Timers in the trac tool
+# Timers of the trac tool
 
 - A set of timers has been implemented directly in the trac tool. Next to the runtime for different parts of the code, also estimates of the memory needs and the problem size are reported.
-- Example output of the timers reported by the trac tool:
+- Example of output reported by the trac tool:
 ```
-TIMER_INIT = 0.028 s
-TIMER_INPUT = 1.137 s
-TIMER_OUTPUT = 0.876 s
-TIMER_ADVECT = 0.735 s
-TIMER_DECAY = 0.148 s
-TIMER_DIFFMESO = 0.289 s
-TIMER_DIFFTURB = 0.339 s
-TIMER_ISOSURF = 0.000 s
-TIMER_METEO = 1.191 s
-TIMER_POSITION = 0.057 s
-TIMER_SEDI = 0.000 s
-TIMER_OHCHEM = 0.000 s
-TIMER_WETDEPO = 0.000 s
-TIMER_TOTAL = 4.820 s
+SIZE_NP = 10000
+SIZE_TASKS = 1
+SIZE_THREADS = 4
 MEMORY_ATM = 1220.7 MByte
 MEMORY_CACHE = 1885.26 MByte
 MEMORY_METEO = 6812.07 MByte
 MEMORY_DYNAMIC = 4019.6 MByte
 MEMORY_STATIC = 1307.61 MByte
-SIZE_NP = 10000
-SIZE_TASKS = 1
-SIZE_THREADS = 4
+TIMER_INIT = 0.027 s
+TIMER_INPUT = 1.163 s
+TIMER_OUTPUT = 0.860 s
+TIMER_ADVECT = 0.711 s
+TIMER_DECAY = 0.155 s
+TIMER_DIFFMESO = 0.000 s
+TIMER_DIFFTURB = 0.000 s
+TIMER_ISOSURF = 0.000 s
+TIMER_METEO = 0.993 s
+TIMER_POSITION = 0.054 s
+TIMER_SEDI = 0.000 s
+TIMER_OHCHEM = 0.000 s
+TIMER_WETDEPO = 0.000 s
+TIMER_TOTAL = 3.982 s
+
 ```
-- Some timers are zero because the module has not been used in this run.
-- The memory needs have been derived from analyzing the data structures used in the code and are not based on measurements.
 - SIZE_NP refers to the number of particles used in the simulation. SIZE_TASKS refers to the number of MPI tasks. SIZE_THREADS refers to the number of OpenMP threads.
+- The memory needs have been derived by analyzing the data structures used in the code and are not based on measurements.
+- Some timers are zero because the corresponding modules have not been used in this run.
+- A simple optimization of memory needs (and runtime!) is to adjust the constants EX, EY, and EZ defined in libtrac.h to match the grid dimensions of the meteorological data set and the constant NP to match the number of particles used in the simulation.
 
 # Profiling of CPU runs
 
