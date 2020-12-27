@@ -4,7 +4,7 @@ This document describes the use of [ERA-Interim reanalysis data](https://www.ecm
 
 * ERA-Interim is a global atmospheric reanalysis that is available from 1 January 1979 to 31 August 2019. It has been superseded by the ERA5 reanalysis.
 * The data assimilation system used to produce ERA-Interim is based on a 2006 release of the IFS (Cy31r2). The system includes a 4-dimensional variational analysis (4D-Var) with a 12-hour analysis window. The spatial resolution of the data set is approximately 80 km (T255 spectral) on 60 levels in the vertical from the surface up to 0.1 hPa. 
-* For a detailed documentation of the ERA-Interim Archive  see Berrisford et al. (2011). An open-access journal article describing the ERA-Interim reanalysis is available from the Quarterly Journal of the Royal Meteorological Society. Additional details of the modelling and data assimilation system used to produce ERA-Interim can be found in the IFS documentation Cy31r1.
+* For detailed documentation of the ERA-Interim Archive see Berrisford et al. (2011). An open-access journal article describing the ERA-Interim reanalysis is available from the Quarterly Journal of the Royal Meteorological Society. Additional details of the modeling and data assimilation system used to produce ERA-Interim can be found in the IFS documentation Cy31r1.
 
 # Download of ERA-Interim data
 
@@ -16,7 +16,7 @@ This document describes the use of [ERA-Interim reanalysis data](https://www.ecm
 # Interpolation to pressure levels
 
 * The second step is to interpolate the ERA-Interim data from model levels to pressure levels. Here, a set of target pressure levels needs to be selected. It is recommended to use a set of 60 pressure levels that matches the vertical sampling of the model level data (as defined by a fixed surface pressure of 1013.25 hPa and [ECMWF's a and b level coefficients](https://www.ecmwf.int/en/forecasts/documentation-and-support/60-model-levels)).
-* In this step the CDO tools sould also be used to convert from grib to netCDF file format.
+* In this step the CDO tools should also be used to convert from grib to netCDF file format.
 * The script below has been used to prepare ERA-Interim netCDF files for MPTRAC:
 
 ```
