@@ -1,4 +1,4 @@
-This document describes the use of [ERA-Interim reanalysis data](https://www.ecmwf.int/en/forecasts/datasets/reanalysis-datasets/era-interim) to run the MPTRAC model.
+This page describes the use of [ERA-Interim reanalysis data](https://www.ecmwf.int/en/forecasts/datasets/reanalysis-datasets/era-interim) to run the MPTRAC model.
 
 # ERA-Interim data
 
