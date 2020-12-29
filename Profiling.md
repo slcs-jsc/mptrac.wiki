@@ -11,30 +11,30 @@
 - Example of output reported by the trac tool:
 ```
 SIZE_NP = 10000
-SIZE_TASKS = 1
-SIZE_THREADS = 4
+SIZE_MPI_TASKS = 1
+SIZE_OMP_THREADS = 4
+SIZE_ACC_DEVICES = 0
 MEMORY_ATM = 1220.7 MByte
 MEMORY_CACHE = 1885.26 MByte
 MEMORY_METEO = 6812.07 MByte
 MEMORY_DYNAMIC = 4019.6 MByte
 MEMORY_STATIC = 1307.61 MByte
-TIMER_INIT = 0.027 s
-TIMER_INPUT = 1.163 s
-TIMER_OUTPUT = 0.860 s
-TIMER_ADVECT = 0.711 s
-TIMER_DECAY = 0.155 s
-TIMER_DIFFMESO = 0.000 s
-TIMER_DIFFTURB = 0.000 s
+TIMER_INIT = 1.134 s
+TIMER_INPUT = 0.001 s
+TIMER_OUTPUT = 0.852 s
+TIMER_ADVECT = 0.705 s
+TIMER_DECAY = 0.141 s
+TIMER_DIFFMESO = 0.275 s
+TIMER_DIFFTURB = 0.322 s
 TIMER_ISOSURF = 0.000 s
-TIMER_METEO = 0.993 s
-TIMER_POSITION = 0.054 s
+TIMER_METEO = 1.140 s
+TIMER_POSITION = 0.050 s
 TIMER_SEDI = 0.000 s
 TIMER_OHCHEM = 0.000 s
 TIMER_WETDEPO = 0.000 s
-TIMER_TOTAL = 3.982 s
-
+TIMER_TOTAL = 4.639 s
 ```
-- SIZE_NP refers to the number of particles used in the simulation. SIZE_TASKS refers to the number of MPI tasks. SIZE_THREADS refers to the number of OpenMP threads.
+- SIZE_NP refers to the number of particles used in the simulation. SIZE_MPI_TASKS refers to the number of MPI tasks. SIZE_OMP_THREADS refers to the number of OpenMP threads per MPI task. SIZE_ACC_DEVICES refers to the number of GPU devices per MPI task.
 - The memory needs have been derived by analyzing the data structures used in the code and are not based on measurements.
 - Some timers are zero because the corresponding modules have not been used in this run.
 - A simple optimization of memory needs (and runtime!) is to adjust the constants EX, EY, and EZ defined in libtrac.h to match the grid dimensions of the meteorological data set and the constant NP to match the number of particles used in the simulation.
