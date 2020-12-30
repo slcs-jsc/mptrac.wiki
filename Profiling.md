@@ -1,11 +1,13 @@
 # Profiling
 
+## Introdution
+
 - In software engineering, profiling ("program profiling", "software profiling") is a form of dynamic program analysis that measures, for example, the space (memory) or time complexity of a program, the usage of particular instructions, or the frequency and duration of function calls. Most commonly, profiling information serves to aid program optimization.
 - Profiling is achieved by instrumenting either the program source code or its binary executable form using a tool called a profiler (or code profiler). Profilers may use a number of different techniques, such as event-based, statistical, instrumented, and simulation methods.
 - Profilers use a wide variety of techniques to collect data, including hardware interrupts, code instrumentation, instruction set simulation, operating system hooks, and performance counters. Profilers are used in the performance engineering process.
 - See [Wikipedia web site](https://en.wikipedia.org/wiki/Profiling_(computer_programming)) for general information on profiling.
 
-# Timers of the trac tool
+## Timers of the trac tool
 
 - A set of timers has been implemented directly in the trac tool. Next to the runtime for different parts of the code, also estimates of the memory needs and the problem size are reported.
 - Example of output reported by the trac tool:
@@ -39,12 +41,12 @@ TIMER_TOTAL = 4.639 s
 - Some timers are zero because the corresponding modules have not been used in this run.
 - A simple optimization of memory needs (and runtime!) is to adjust the constants EX, EY, and EZ defined in libtrac.h to match the grid dimensions of the meteorological data set and the constant NP to match the number of particles used in the simulation.
 
-# Profiling of CPU runs
+## Profiling of CPU runs
 
 - CPU profiling of MPTRAC is enabled by means of gprof. See the [gprof web site](http://sourceware.org/binutils/docs/gprof/) for details.
 - Uncomment "PROF = 1" in the Makefile, recompile the code, and run a test case. Runtime information will be collected in the file "gmon.out". Use "gprof <binary>" to see the runtime profile.
 
-# Profiling of GPU runs
+## Profiling of GPU runs
 
 - GPU profiling is enabled by means of NVIDIA Nsight Systems. See the [NVIDIA Nsight Systems web site](https://developer.nvidia.com/nsight-systems) for details.
 - To see NVTX markers in the timeline, uncomment "USE_NVTX = 1" in the Makefile before the compilation.
