@@ -1,8 +1,8 @@
-# What is git?
+# Git
 
 * Git is a distributed version-control system for tracking changes in any set of files, originally designed for coordinating work among programmers cooperating on source code during software development. Its goals include speed, data integrity, and support for distributed, non-linear workflow. See [https://en.wikipedia.org/wiki/Git](https://en.wikipedia.org/wiki/Git).
 
-# What is GitHub?
+# GitHub
 
 * GitHub, Inc. is a subsidiary of Microsoft which provides hosting for software development and version control using Git. It offers the distributed version control and source code management (SCM) functionality of Git, plus its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, continuous integration and wikis for every project.
 
