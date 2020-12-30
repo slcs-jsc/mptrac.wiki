@@ -39,4 +39,4 @@
 ```
 /p/fastdata/slmet/slmet111/met_data/ecmwf/era_interim/grib_0.75deg
 ```
-* You need to register to get access to the meteocloud data archive, see [this web](https://datapub.fz-juelich.de/slcs/meteocloud) site for details.
+* You need to register to get access to the meteocloud data archive, see [this web site](https://datapub.fz-juelich.de/slcs/meteocloud) for details.
