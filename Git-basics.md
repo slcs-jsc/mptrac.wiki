@@ -2,11 +2,11 @@
 
 ## Introduction
 
+* Git is used for distributed version control of the MPTRAC source code. A remote git repository of MPTRAC is hosted on GitHub.
+
 * Git is a distributed version control system for tracking changes in any set of files, originally designed for coordinating work among programmers cooperating on source code during software development. Its goals include speed, data integrity, and support for distributed, non-linear workflow.
 
 * GitHub, Inc. is a subsidiary of Microsoft which provides hosting for software development and version control using Git. It offers the distributed version control and source code management (SCM) functionality of Git, plus its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, continuous integration and wikis for every project.
-
-* Git is used for distributed version control of the MPTRAC source code. A remote git repository of MPTRAC is hosted on GitHub.
 
 ## Working with repositories
 
