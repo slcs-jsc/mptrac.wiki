@@ -85,7 +85,8 @@ Each sample counts as 0.01 seconds.
     #     nsys profile -o wodiff --delay 7 ...      limits the profiling to 7 sec                                                                                                                                    
 
     # Calculate trajectories...                                                                                                                                                                     
-    nsys profile -f true -o wodiff --trace=nvtx,osrt,openacc --stats=true $trac/trac data/dirlist trac.ctl atm_split.tab meteo/ei ATM_BASENAME atm | tee data/log_trac.txt
+    nsys profile -f true -o wodiff --trace=nvtx,osrt,openacc --stats=true \
+        $trac/trac data/dirlist trac.ctl atm_split.tab meteo/ei ATM_BASENAME atm | tee data/log_trac.txt
 ```
 - After the execution, you can visualize .qdrep files in nsys-ui.
 - Take a look at "Nsight Sytems notes" for other useful options.
