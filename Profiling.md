@@ -45,7 +45,7 @@ TIMER_TOTAL = 4.639 s
 
 - CPU profiling of MPTRAC is enabled by means of gprof. See the [gprof web site](http://sourceware.org/binutils/docs/gprof/) for details.
 - Uncomment "PROF = 1" in the Makefile, recompile the code, and run a test case.
-- Runtime information will be collected in the file "gmon.out" in the workig directory.
+- Runtime information will be collected in the file "gmon.out" in the working directory.
 - Use "gprof [binary]" to see the runtime profile.
 - Example output for the trac tool:
 ```
