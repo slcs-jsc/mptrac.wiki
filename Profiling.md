@@ -44,7 +44,32 @@ TIMER_TOTAL = 4.639 s
 ## Profiling of CPU runs
 
 - CPU profiling of MPTRAC is enabled by means of gprof. See the [gprof web site](http://sourceware.org/binutils/docs/gprof/) for details.
-- Uncomment "PROF = 1" in the Makefile, recompile the code, and run a test case. Runtime information will be collected in the file "gmon.out". Use "gprof <binary>" to see the runtime profile.
+- Uncomment "PROF = 1" in the Makefile, recompile the code, and run a test case.
+- Runtime information will be collected in the file "gmon.out" in the workig directory.
+- Use "gprof [binary]" to see the runtime profile.
+- Example output for the trac tool:
+```
+Flat profile:
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ms/call  ms/call  name    
+ 27.09      2.85     2.85 21071464     0.00     0.00  intpol_met_space_3d
+ 15.49      4.48     1.63       96    16.98    17.61  write_output
+  8.27      5.35     0.87     7770     0.11     0.68  frame_dummy
+  7.13      6.10     0.75 11636847     0.00     0.00  intpol_met_time_3d
+  5.04      6.63     0.53                             gomp_team_barrier_wait_end
+  4.56      7.11     0.48                             cspline_eval
+  3.33      7.46     0.35  2357631     0.00     0.00  clim_tropo
+  3.33      7.81     0.35                             __cos_avx
+  3.04      8.13     0.32                             __printf_fp_l
+  2.57      8.40     0.27                             gsl_ran_gaussian_ziggurat
+  2.28      8.64     0.24  3977062     0.00     0.00  intpol_met_space_2d
+  2.28      8.88     0.24        3    80.00    80.00  spline
+  2.09      9.10     0.22                             __mpn_divrem
+  1.71      9.28     0.18                             gomp_barrier_wait_end
+  1.62      9.45     0.17  7475552     0.00     0.00  locate_irr
+  1.05      9.56     0.11  2658144     0.00     0.00  intpol_met_time_2d
+```
 
 ## Profiling of GPU runs
 
