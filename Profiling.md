@@ -94,6 +94,6 @@ Each sample counts as 0.01 seconds.
 
 ## Further reading
 
-- [Wikipedia entry on profiling](https://en.wikipedia.org/wiki/Profiling_(computer_programming))
-- [NVIDIA Nsight Systems web site](https://developer.nvidia.com/nsight-systems)
-- [gprof web site](http://sourceware.org/binutils/docs/gprof/)
+- https://en.wikipedia.org/wiki/Profiling_(computer_programming)
+- https://developer.nvidia.com/nsight-systems
+- http://sourceware.org/binutils/docs/gprof
