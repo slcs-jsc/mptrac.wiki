@@ -19,7 +19,7 @@
 
 * The JUWELS cluster module is composed of more than 2000 standard compute nodes. Each compute node consists of 48 compute cores and is equipped with 96 GByte of memory. Although there are 48 compute cores physically, a larger number of cores, e.g., 96 cores, can be used by means of the hyper-threading approach in the OpenMP parallelization. Hyper-treading can help to use the compute cores more effectively.
 * The JUWELS booster module is composed of 936 compute nodes with 48 cores and 512 GByte per node. Each compute node is equipped with 4 NVIDIA A100 Tensor Core-GPUs, which can be used by means of the OpenACC parallelization.
-* Examples of how to set up the job scripts for different types of MPI/OpenMP/OpenACC simulations can be found in [JUWELS Quick Introdution](https://apps.fz-juelich.de/jsc/hps/juwels/quickintro.html).
+* Examples of how to set up the job scripts for different types of MPI/OpenMP/OpenACC simulations can be found in [JUWELS Quick Introduction](https://apps.fz-juelich.de/jsc/hps/juwels/quickintro.html).
 * Alternatively, MPTRAC has also been used on the [JURECA-DC system](https://apps.fz-juelich.de/jsc/hps/jureca/quickintro.html).
 
 ## Further Reading
