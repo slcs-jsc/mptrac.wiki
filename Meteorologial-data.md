@@ -12,17 +12,18 @@
 * It is possible to provide meteo data on model levels rather than pressure levels. In this case, pressure (PL) on model levels is required as an additional input variable in order to perform a vertical interpolation from model levels to pressure levels.
 * See the example/meteo/ directory in the MPTRAC repository for an example of the meteo data netCDF files.
 
-## The ERA-Interim reanalysis
+## The ECMWF reanalyses
 
-* As an example, we discuss the use of [ERA-Interim reanalysis](https://www.ecmwf.int/en/forecasts/datasets/reanalysis-datasets/era-interim) data to run the MPTRAC model.
-* ERA-Interim is a global atmospheric reanalysis that is available from 1 January 1979 to 31 August 2019.
-* The data assimilation system used to produce ERA-Interim is based on a 2006 release of the IFS (Cy31r2). The system includes a 4-dimensional variational analysis (4D-Var) with a 12-hour analysis window. The spatial resolution of the data set is approximately 80 km (T255 spectral) on 60 levels in the vertical from the surface up to 0.1 hPa. 
-* For detailed documentation of the ERA-Interim Archive see Berrisford et al. (2011). An open-access journal article describing the ERA-Interim reanalysis is available from the Quarterly Journal of the Royal Meteorological Society. Additional details of the modeling and data assimilation system used to produce ERA-Interim can be found in the IFS documentation Cy31r1.
+### Overview
+
+* As an example, we discuss the use of [ERA-Interim](https://www.ecmwf.int/en/forecasts/datasets/reanalysis-datasets/era-interim) and [ERA5](https://www.ecmwf.int/en/forecasts/datasets/reanalysis-datasets/era5) reanalysis data provided by the European Centre for Medium-Range Weather Forecasts (ECMWF) to run the MPTRAC model.
+* ERA-Interim is a global atmospheric reanalysis that is available from 1 January 1979 to 31 August 2019. The data assimilation system used to produce ERA-Interim is based on a 2006 release of the IFS (Cy31r2). The system includes a 4-dimensional variational analysis (4D-Var) with a 12-hour analysis window. The spatial resolution of the data set is approximately 80 km (T255 spectral) on 60 levels in the vertical from the surface up to 0.1 hPa.
+* A first segment of the ERA5 dataset is now available for public use (1979 to within 5 days of real time). ERA5 provides hourly estimates of a large number of atmospheric, land and oceanic climate variables. The data cover the Earth on a 30 km grid and resolve the atmosphere using 137 levels from the surface up to a height of 80 km. ERA5 includes information about uncertainties for all variables at reduced spatial and temporal resolutions.
 
 ### Download of ERA-Interim data
 
-* The first step is to download the ERA-Interim data from [ECMWF's data archive](https://apps.ecmwf.int/datasets/data/interim-full-daily).
-* It is recommended to download data in grib file format at 0.75°x0.75° horizontal resolution, on all 60 model levels, and at 6-hourly time intervals.
+* The first step is to download the ERA-Interim data from [ECMWF's data archive](https://apps.ecmwf.int/datasets/data/interim-full-daily). It is recommended to download data in grib file format at 0.75°x0.75° horizontal resolution, on all 60 model levels, and at 6-hourly time intervals.
+* Alternatively, download ERA5 from the [Copernicus Climate Change Service (C3S) Climate Date Store](https://cds.climate.copernicus.eu/#!/search?text=ERA5&type=dataset). It is recommended to download the data in grib file format at 0.3°x0.3° horizontal resolution, on all 137 model levels, and at hourly time intervals.
 
 ### Interpolation to pressure levels
 
