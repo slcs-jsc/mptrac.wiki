@@ -62,15 +62,15 @@
 ```
     /p/fastdata/slmet/slmet111/met_data/ecmwf/era5/grib
 ```
-* MERRA2 netCDF data files can be found here, but need to require interpolation from model levels to pressure levels by means of MPTRAC:
+* MERRA2 netCDF data files can be found here, but require interpolation from model to pressure levels by means of MPTRAC:
 ```
     /p/fastdata/slmet/slmet111/met_data/nasa/merra-2/hybrid
 ```
-* NCAR/NCEP Reanalysis 1 data files can be found here:
+* NCAR/NCEP Reanalysis 1 data files for MPTRAC can be found here:
 ```
     /p/fastdata/slmet/slmet111/met_data/ncep/reanalysis/nc 
 ```
-* NEP GFS forecasts can be foun here:
+* NCEP GFS forecasts can be found here:
 ```
     /p/fastdata/slmet/slmet111/met_data/ncep/gfs
 ```
