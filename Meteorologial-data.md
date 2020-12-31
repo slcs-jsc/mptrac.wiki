@@ -3,7 +3,7 @@
 ## Introduction
 
 * The MPTRAC model needs meteorological input data (winds, temperature, ...) to perform the trajectory calculations and for other tasks.
-* The meteo data should be provided as netCDF files on a regular (pressure, longitude, latitude) grid. Each time step of the reanalysis data should be provided as a separate netCDF file. The time step of the corresponding meteo data file is inferred from the filename:
+* The meteo data should be provided as netCDF files on a regular grid (pressure, longitude, latitude). Each time step of the reanalysis data should be provided as a separate netCDF file. The time step of the corresponding meteo data file is inferred from the filename:
 ```
      <basename>_<YYYY>_<MM>_<DD>_<HH>.nc
 ```
