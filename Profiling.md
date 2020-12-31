@@ -68,6 +68,7 @@ Each sample counts as 0.01 seconds.
   1.71      9.28     0.18                             gomp_barrier_wait_end
   1.62      9.45     0.17  7475552     0.00     0.00  locate_irr
   1.05      9.56     0.11  2658144     0.00     0.00  intpol_met_time_2d
+  ...
 ```
 
 ## Profiling of GPU runs
