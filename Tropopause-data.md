@@ -23,7 +23,7 @@
 
 * The trac tool of MPTRAC can extract the tropopause pressure along the trajectories.
 
-* The tropopause pressure needs to be selected as quantity "pt":
+* The tropopause pressure needs to be selected as quantity "pt", for example:
 
 ```
     NQ = 1
@@ -38,7 +38,7 @@
 
 * The tropopause data are provided as netCDF files. Each data file may contain one or more time steps of the reanalysis.
 
-* The data files provide geopotential height, pressure, temperature, and water vapor volume mixing ratios for the cold point, WMNO1st and 2nd tropopause, and the dynamical tropopause.
+* The data files provide geopotential height, pressure, temperature, and water vapor volume mixing ratios for the cold point, WMNO 1st and 2nd tropopause, and the dynamical tropopause.
 
 * Tropopause data files for various meteorological reanalyses can be found in the meteocloud data archive in Jülich:
 
