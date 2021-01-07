@@ -4,7 +4,7 @@
 
 ## Determination of the tropopause
 
-* In general, the tropopause data in MPTRAC are calculated from the given meteorological input data, i.e, the dara are not read from the meteo data files.
+* In general, the tropopause data in MPTRAC are calculated from the given meteorological input data, i.e, the data are not read from the meteo data files.
 
 * The meteorological data are interpolated to a fine vertical grid by means of cubic spline interpolation. The tropopause level is estimated based on interpolated data. This approach may improve the vertical resolution of the tropopause data. However, the vertical resolution of the meteorological input data will also play an important role.
 
