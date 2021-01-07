@@ -16,7 +16,7 @@
 | 1           | use NCEP/NCAR reanalysis monthly mean zonal mean climatology |
 | 2           | extract the cold point (temperature minimum) |
 | 3 (default) | use WMO definition based on thermal lapse rate |
-| 4           | extract location of the second tropopause |
+| 4           | extract location of the WMO second tropopause |
 | 5           | use dynamical definition (3.5 PVU in the extratropics and 380 K in the tropics) |
 
 ## Tropopause data along trajectories
@@ -45,3 +45,5 @@
 ```
     /p/fastdata/slmet/slmet111/met_data/tropo
 ```
+
+* The tool "tropo_sample" can be used to extract tropopause data from the netCDF files created by "tropo" for a set of locations specified as an particle data file (atm*tab).
