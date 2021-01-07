@@ -1,8 +1,8 @@
-= OH Chemistry =
+# OH Chemistry
 
 * This wiki page describes an MPTRAC module to simulate the chemical reaction of a species with the hydroxyl radical (OH).
 
-== Introduction ==
+## Introduction
 
 * Various species are decomposed by chemical reaction with OH,
 
@@ -44,11 +44,13 @@ which causes a loss of the mass of the species over time.
 
 * To neglect the temperature dependence of the low- or high-pressure limits, the parameters Trefn or Trefm can be set to zero.
 
-== Atmospheric concentrations of OH ==
+* Note that the simulation of loss of mass by exponential decay over time may have to be switched off if the OH chemistry module is activated (set TDEC_TROP and TDEC_STRAT to zero).
+
+## Atmospheric concentrations of OH
 
 * The atmospheric concentrations of OH are obtained by linear interpolation of the monthly mean zonal mean climatology of Grooss and Russell [2005], which has been derived from HALOE satellite measurements.
 
-== Reaction rates for sulfur dioxide ==
+## Reaction rates for sulfur dioxide
 
 * The parameters for the reaction of sulfur dioxde (SO2) with OH can be found in the JPL data evaluation [Burkholder et al., 2015]:
 
@@ -59,7 +61,7 @@ which causes a loss of the mass of the species over time.
     OH_CHEM[3] = 0.0
 ```
 
-== References ==
+## References
 
 * J. B. Burkholder, S. P. Sander, J. Abbatt, J. R. Barker, R. E. Huie, C. E. Kolb, M. J. Kurylo, V. L. Orkin, D. M. Wilmouth, and P. H. Wine "Chemical Kinetics and Photochemical Data for Use in Atmospheric Studies, Evaluation No. 18," JPL Publication 15-10, Jet Propulsion Laboratory, Pasadena, http://jpldataeval.jpl.nasa.gov, 2015.
 
