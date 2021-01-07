@@ -31,7 +31,7 @@
     ki = kim * pow(T / Trefm, -m)
 ```
 
-* To activate the MPTRAC module, the constants k0n, kin, Trefn, and Trefm need to be specified as control parameters:
+* To activate the MPTRAC OH chemistry module, the constants k0n, kin, Trefn, and Trefm need to be specified as control parameters:
 
 ```
     OH_CHEM[0] = k0n
@@ -40,7 +40,7 @@
     OH_CHEM[3] = Trefm
 ```
 
-* To neglect the temperature dependence of the low- or high-pressure limits, the parameters Trefn or Trefm can be set to zero.
+* The parameters Trefn or Trefm can be set to zero in order to neglect the temperature dependence of the low- or high-pressure limits.
 
 * Note that the simulation of loss of mass by exponential decay over time may have to be switched off if the OH chemistry module is activated (set TDEC_TROP and TDEC_STRAT to zero).
 
