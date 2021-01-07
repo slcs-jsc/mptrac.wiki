@@ -1,0 +1,66 @@
+= OH Chemistry =
+
+* This wiki page describes an MPTRAC module to simulate the chemical reaction of a species with the hydroxyl radical (OH).
+
+== Introduction ==
+
+* Various species are decomposed by chemical reaction with OH,
+
+```
+    X + OH + M -> XOH + M,
+```
+
+which causes a loss of the mass of the species over time.
+
+* The reaction rate (k) of this reaction depends on temperature (T):
+
+```
+    k = k0 * M / (1. + k0 * M / ki) * pow(0.6, 1. / (1. + c * c))
+
+    c = log10(k0 * M / ki)
+```
+
+* The molecular density of air is calculated according to:
+
+```
+    M = 7.243e21 * (p / p0) / T
+```
+
+* The low and high pressure limits of the reaction rate are given by:
+
+```
+    k0 = k0n * pow(T / Trefn, -n)
+    ki = kim * pow(T / Trefm, -m)
+```
+
+* To activate the MPTRAC module, the constants k0n, kin, Trefn, and Trefm need to be specified as control parameters:
+
+```
+    OH_CHEM[0] = k0n
+    OH_CHEM[1] = Trefn
+    OH_CHEM[2] = kim
+    OH_CHEM[3] = Trefm
+```
+
+* To neglect the temperature dependence of the low- or high-pressure limits, the parameters Trefn or Trefm can be set to zero.
+
+== Atmospheric concentrations of OH ==
+
+* The atmospheric concentrations of OH are obtained by linear interpolation of the monthly mean zonal mean climatology of Grooss and Russell [2005], which has been derived from HALOE satellite measurements.
+
+== Reaction rates for sulfur dioxide ==
+
+* The parameters for the reaction of sulfur dioxde (SO2) with OH can be found in the JPL data evaluation [Burkholder et al., 2015]:
+
+``` 
+    OH_CHEM[0] = 3.3e-31
+    OH_CHEM[1] = 4.3
+    OH_CHEM[2] = 1.6e-12
+    OH_CHEM[3] = 0.0
+```
+
+== References ==
+
+* J. B. Burkholder, S. P. Sander, J. Abbatt, J. R. Barker, R. E. Huie, C. E. Kolb, M. J. Kurylo, V. L. Orkin, D. M. Wilmouth, and P. H. Wine "Chemical Kinetics and Photochemical Data for Use in Atmospheric Studies, Evaluation No. 18," JPL Publication 15-10, Jet Propulsion Laboratory, Pasadena, http://jpldataeval.jpl.nasa.gov, 2015.
+
+* Grooß, J.-U. and Russell III, J. M.: Technical note: A stratospheric climatology for O3, H2O, CH4, NOx, HCl and HF derived from HALOE measurements, Atmos. Chem. Phys., 5, 2797–2807, https://doi.org/10.5194/acp-5-2797-2005, 2005.
