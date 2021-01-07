@@ -6,6 +6,8 @@
 
 * In general, the tropopause data in MPTRAC are directly calculated from the given meteorological input data (and not read from the data files).
 
+* The meteorological data are interpolated to a fine vertical grid by means of cubic spline interpolation. The tropopause level is estimated based on interpolated data. This approach may improve the vertical resolution of the tropopause data. However, the vertical resolution of the meteorological input data will also play an important role.
+
 * The method used to extract the height level of the tropopause is selected by the parameter MET_TROPO.
 
 * The following options to determine the tropopause have been implemented:
