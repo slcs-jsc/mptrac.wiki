@@ -4,13 +4,13 @@
 
 ## Determination of the tropopause
 
-* In general, the tropopause data in MPTRAC are directly calculated from the given meteorological input data.
+* In general, the tropopause data in MPTRAC are directly calculated from the given meteorological input data (and not read from the data files).
 
 * The method used to extract the height level of the tropopause is selected by the parameter MET_TROPO.
 
 * The following options to determine the tropopause have been implemented:
 
-| Parameter MET_TROPO | Description       |
+| MET_TROPO | Description       |
 | ------------------- | ----------------- |
 | 0           | no tropopause is calculated |
 | 1           | use NCEP/NCAR reanalysis monthly mean zonal mean climatology |
@@ -18,3 +18,30 @@
 | 3 (default) | use WMO definition based on thermal lapse rate |
 | 4           | extract location of the second tropopause |
 | 5           | use dynamical definition (3.5 PVU in the extratropics and 380 K in the tropics) |
+
+## Tropopause data along trajectories
+
+* The trac tool of MPTRAC can extract the tropopause pressure along the trajectories.
+
+* The tropopause pressure needs to be selected as quantity "pt":
+
+```
+    NQ = 1
+    QT_NAME[0] = pt
+```
+
+* The default unit is "hPa".
+
+## Tropopause data files
+
+* MPTRAC provides the tool "tropo" that generates tropopause data files from given meteorological input data.
+
+* The tropopause data are provided as netCDF files. Each data file may cotai one or more time steps of the reanalysis.
+
+* The data files provide geopotential height, pressure, temperature, and water vapor volume mixing ratios for the cold point, WMNO1st and 2nd tropopause, and the dynamical tropopause.
+
+* Tropopause data files for various meteorological reanalyses can be found in the meteocloud data archive in Jülich:
+
+```
+    /p/fastdata/slmet/slmet111/met_data/tropo
+```
