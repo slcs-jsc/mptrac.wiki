@@ -1,6 +1,6 @@
-# OH Chemistry
+# OH chemistry
 
-* This wiki page describes an MPTRAC module to simulate the chemical reaction of a species with the hydroxyl radical (OH).
+* This wiki page describes the MPTRAC module to simulate the chemical reaction of a species with the hydroxyl radical (OH).
 
 ## Introduction
 
