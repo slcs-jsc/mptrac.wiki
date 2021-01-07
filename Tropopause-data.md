@@ -27,7 +27,7 @@
 
 ```
     NQ = 1
-    QT_NAME[0] = pt
+    QNT_NAME[0] = pt
 ```
 
 * The default unit is "hPa".
