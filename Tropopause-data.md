@@ -40,10 +40,16 @@
 
 * The data files provide geopotential height, pressure, temperature, and water vapor volume mixing ratios for the cold point, WMNO 1st and 2nd tropopause, and the dynamical tropopause.
 
+* The tool "tropo_sample" can be used to extract tropopause data from the netCDF files created by "tropo" for a set of locations specified as an particle data file (atm*tab).
+
 * Tropopause data files for various meteorological reanalyses can be found in the meteocloud data archive in Jülich:
 
 ```
     /p/fastdata/slmet/slmet111/met_data/tropo
 ```
 
-* The tool "tropo_sample" can be used to extract tropopause data from the netCDF files created by "tropo" for a set of locations specified as an particle data file (atm*tab).
+## References
+
+* NCEP/NCAR Reanalysis-1: https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.pressure.html
+
+* WMO tropopause definition: https://library.wmo.int/doc_num.php?explnum_id=6960
