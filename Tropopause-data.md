@@ -1,6 +1,6 @@
 # Tropopause data
 
-* This wiki page provides some information on the methods used to calculate and extract tropopause data with MPTRAC.
+* This wiki page provides information on the methods used to calculate and extract tropopause data with MPTRAC.
 
 ## Determination of the tropopause
 
