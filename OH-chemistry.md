@@ -4,10 +4,10 @@
 
 ## Introduction
 
-* Various species are decomposed by chemical reaction with OH, which causes a loss of the mass of the species over time.
+* Various species are decomposed by chemical reaction with OH, which causes a loss of the mass of the species over time:
 
 ```
-    X + OH + M -> XOH + M,
+    X + OH + M -> XOH + M
 ```
 
 * The reaction rate (k) of this reaction depends on temperature (T):
