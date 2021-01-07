@@ -10,7 +10,7 @@
     X + OH + M -> XOH + M
 ```
 
-* The reaction rate (k) of this reaction depends on temperature (T):
+* The reaction rate k of this reaction is calculated from:
 
 ```
     k = k0 * M / (1. + k0 * M / ki) * pow(0.6, 1. / (1. + c * c))
@@ -18,7 +18,7 @@
     c = log10(k0 * M / ki)
 ```
 
-* The molecular density of air is calculated according to:
+* The molecular density of air is calculated from:
 
 ```
     M = 7.243e21 * (p / p0) / T
