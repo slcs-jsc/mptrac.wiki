@@ -6,13 +6,15 @@
 
 * In general, the tropopause data in MPTRAC are directly calculated from the given meteorological input data.
 
-* The following options have been implemented:
+* The method used to extract the height level of the tropopause is selected by the parameter MET_TROPO.
 
-| MET_TROPO | description       |
-| --------- | ----------------- |
-| 0 | no tropopause is calculated |
-| 1 | use NCEP/NCAR reanalysis monthly mean zonal mean climatology |
-| 2 | extract the cold point (temperature minimum) |
+* The following options to determine the tropopause have been implemented:
+
+| Parameter MET_TROPO | Description       |
+| ------------------- | ----------------- |
+| 0           | no tropopause is calculated |
+| 1           | use NCEP/NCAR reanalysis monthly mean zonal mean climatology |
+| 2           | extract the cold point (temperature minimum) |
 | 3 (default) | use WMO definition based on thermal lapse rate |
-| 4 | extract location of the second tropopause |
-| 5 | use dynamical definition (3.5 PVU in the extratropics and 380 K i the tropics) |
+| 4           | extract location of the second tropopause |
+| 5           | use dynamical definition (3.5 PVU in the extratropics and 380 K in the tropics) |
