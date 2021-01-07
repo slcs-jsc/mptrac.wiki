@@ -36,7 +36,7 @@
 
 * MPTRAC provides the tool "tropo" that generates tropopause data files from given meteorological input data.
 
-* The tropopause data are provided as netCDF files. Each data file may cotai one or more time steps of the reanalysis.
+* The tropopause data are provided as netCDF files. Each data file may contain one or more time steps of the reanalysis.
 
 * The data files provide geopotential height, pressure, temperature, and water vapor volume mixing ratios for the cold point, WMNO1st and 2nd tropopause, and the dynamical tropopause.
 
