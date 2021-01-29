@@ -35,9 +35,9 @@
 
 ```
     OH_CHEM[0] = k0n
-    OH_CHEM[1] = Trefn
+    OH_CHEM[1] = n
     OH_CHEM[2] = kim
-    OH_CHEM[3] = Trefm
+    OH_CHEM[3] = m
 ```
 
 * The parameters Trefn or Trefm can be set to zero in order to neglect the temperature dependence of the low- or high-pressure limits.
