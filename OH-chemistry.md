@@ -40,7 +40,7 @@
     OH_CHEM[3] = m
 ```
 
-* The parameters Trefn or Trefm can be set to zero in order to neglect the temperature dependence of the low- or high-pressure limits.
+* The parameters n or m can be set to zero in order to neglect the temperature dependence of the low- or high-pressure limits.
 
 * Note that the simulation of loss of mass by exponential decay over time may have to be switched off if the OH chemistry module is activated (set TDEC_TROP and TDEC_STRAT to zero).
 
