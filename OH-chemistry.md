@@ -31,7 +31,7 @@
     ki = kim * pow(T / Trefm, -m)
 ```
 
-* To activate the MPTRAC OH chemistry module, the constants k0n, kin, Trefn, and Trefm need to be specified as control parameters:
+* To activate the MPTRAC OH chemistry module, the constants k0n, kin, n, and m need to be specified as control parameters:
 
 ```
     OH_CHEM[0] = k0n
