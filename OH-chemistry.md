@@ -53,14 +53,14 @@
 * The parameters for the reaction of sulfur dioxde (SO2) with OH can be found in the JPL data evaluation [Burkholder et al., 2015]:
 
 ``` 
-    OH_CHEM[0] = 3.3e-31
-    OH_CHEM[1] = 4.3
-    OH_CHEM[2] = 1.6e-12
-    OH_CHEM[3] = 0.0
+    OH_CHEM[0] = 2.9e-31
+    OH_CHEM[1] = 4.1
+    OH_CHEM[2] = 1.7e-12
+    OH_CHEM[3] = -0.2
 ```
 
 ## References
 
-* J. B. Burkholder, S. P. Sander, J. Abbatt, J. R. Barker, R. E. Huie, C. E. Kolb, M. J. Kurylo, V. L. Orkin, D. M. Wilmouth, and P. H. Wine "Chemical Kinetics and Photochemical Data for Use in Atmospheric Studies, Evaluation No. 18," JPL Publication 15-10, Jet Propulsion Laboratory, Pasadena, http://jpldataeval.jpl.nasa.gov, 2015.
+* J. B. Burkholder, S. P. Sander, J. Abbatt, J. R. Barker, C. Cappa, J. D. Crounse, T. S. Dibble, R. E. Huie,  C. E. Kolb, M. J. Kurylo, V. L. Orkin, C. J. Percival, D. M. Wilmouth, and P. H. Wine "Chemical Kinetics and Photochemical Data for Use in Atmospheric Studies, Evaluation No. 19," JPL Publication 19-5, Jet Propulsion Laboratory, Pasadena, http://jpldataeval.jpl.nasa.gov, 2015.
 
 * Grooß, J.-U. and Russell III, J. M.: Technical note: A stratospheric climatology for O3, H2O, CH4, NOx, HCl and HF derived from HALOE measurements, Atmos. Chem. Phys., 5, 2797–2807, https://doi.org/10.5194/acp-5-2797-2005, 2005.
