@@ -50,7 +50,7 @@
 
 ## Reaction rates for sulfur dioxide
 
-* The parameters for the reaction of sulfur dioxde (SO2) with OH can be found in the JPL data evaluation [Burkholder et al., 2015]:
+* The parameters for the reaction of sulfur dioxde (SO2) with OH can be found in the JPL data evaluation [Burkholder et al., 2020]:
 
 ``` 
     OH_CHEM[0] = 2.9e-31
