@@ -6,4 +6,4 @@
 
 * [README file](https://github.com/slcs-jsc/mptrac/blob/master/README.md)
 
-* [reference manual](https://slcs-jsc.github.io/mptrac)
+* [Reference manual](https://slcs-jsc.github.io/mptrac)
