@@ -2,7 +2,7 @@
 
 ## Overview
 
-* The MPTRAC model comes with a number of individual programs or applications. The most important app of MPTRAC is the tool `trac`, which is used to conduct the trajectory calculations.
+* The MPTRAC model comes with a number of individual programs or applications. The most important app of MPTRAC is the tool `trac', which is used to conduct the trajectory calculations.
 
 * The apps `met_map', `met_prof', and `met_zm' can be used to extract global maps, vertical profiles, and zonal means from meteorological data. The app `met_sample' can be used to sample the meteo data at individual locations in space and time.
 
