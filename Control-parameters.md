@@ -26,9 +26,9 @@ GRID_NX = 300
 GRID_NY = 90
 ```
 
-* Note that whitespaces before and after ` = ' are mandatory!
+* Note that whitespaces before and after the equal sign are mandatory!
 
-* Array index starts counting from zero, `[0]', `[1]', ...
+* Array index starts counting from zero, a[0], a[1], ..., like in C.
 
 * Control parameters can also be specified via the command line:
 
@@ -40,5 +40,5 @@ GRID_NY = 90
 
 * Command line arguments have priority over the value given in the control parameter file `trac.ctl'.
 
-* Use `-' to indicate that no control parameter file is used.
+* Use the minus sign to indicate that no control parameter file is used.
 
