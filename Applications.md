@@ -1,6 +1,6 @@
 # Applications and workflows
 
-## Overview
+## Applications
 
 * The MPTRAC model comes with a number of individual programs or applications. The most important app of MPTRAC is the tool `trac', which is used to conduct the trajectory calculations.
 
