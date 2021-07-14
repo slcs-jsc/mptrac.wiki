@@ -38,7 +38,8 @@ GRID_NY = 90
                INIT_LAT0 -40.59 INIT_LAT1 -40.59
 ```
 
-* Command line arguments have priority over the value given in the control parameter file `trac.ctl'.
+* Command line arguments have priority over the values given in the control parameter file `trac.ctl'.
 
 * Use the minus sign to indicate that no control parameter file is used.
 
+* In most cases, a default value will be used, if no control parameter is given. Check the log output of the MPTRAC apps to make sure the control parameter values are selected as desired.
