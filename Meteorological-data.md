@@ -8,7 +8,7 @@
      <basename>_<YYYY>_<MM>_<DD>_<HH>.nc
 ```
 * At a minimum, MPTRAC needs temperature (T), zonal wind (U), meridional wind (V), and vertical velocity (W). Additionally, many applications need specific humidity (Q), ozone (O3), cloud liquid water content (CLWC), and cloud ice water content (CIWC).
-* It is also necessary to download the surface pressure (PS or LNSP) and the surface geopotential height (Z).
+* It is also necessary to download the surface pressure (PS or LNSP) and the surface geopotential height (Z). Optinally, surface temperature (T2M) and winds (U10M, V10M) are read in.
 * It is possible to provide meteo data on model levels rather than pressure levels. In this case, pressure (PL) on model levels is required as an additional input variable in order to perform a vertical interpolation from model levels to pressure levels.
 * See the example/meteo/ directory in the MPTRAC repository for an example of the meteo data netCDF files.
 
@@ -22,8 +22,8 @@
 
 ### Download of ERA-Interim data
 
-* The first step is to download the ERA-Interim data from [ECMWF's data archive](https://apps.ecmwf.int/datasets/data/interim-full-daily). It is recommended to download the data in grib file format at 0.75Â°x0.75Â° horizontal resolution, on all 60 model levels, and at 6-hourly time intervals.
-* Alternatively, download ERA5 from the [Copernicus Climate Change Service (C3S) Climate Date Store](https://cds.climate.copernicus.eu/#!/search?text=ERA5&type=dataset). It is recommended to download the data in grib file format at 0.3Â°x0.3Â° horizontal resolution, on all 137 model levels, and at hourly time intervals.
+* The first step is to download the ERA-Interim data from [ECMWF's data archive](https://apps.ecmwf.int/datasets/data/interim-full-daily). It is recommended to download the data in grib file format at 0.75°x0.75° horizontal resolution, on all 60 model levels, and at 6-hourly time intervals.
+* Alternatively, download ERA5 from the [Copernicus Climate Change Service (C3S) Climate Date Store](https://cds.climate.copernicus.eu/#!/search?text=ERA5&type=dataset). It is recommended to download the data in grib file format at 0.3°x0.3° horizontal resolution, on all 137 model levels, and at hourly time intervals.
 
 ### Interpolation to pressure levels
 
@@ -44,16 +44,16 @@
     cdo -P 8 -a -f nc -t ecmwf ml2pl,101325,98660.4,93476.7,84269.6,81208.5,79564,77846.6,76060,74208.6,72297.9,70334.7,68326.2,66280.8,64207.6,62116.2,60016.7,57919.3,55834.3,53772,51742,49758.4,47831,45963.2,44153.9,42401.9,40705.8,39064.5,37476.7,35941.1,34456.6,33022,31636.1,30297.6,29005.5,27758.5,26555.6,25395.5,24277.2,23199.5,22161.5,21161.9,20199.7,19273.9,18383.4,17527.3,16704.5,15914,15154.9,14426.2,13727,13056.4,12413.4,11797.1,11206.8,10641.5,10100.5,9582.8,9087.74,8614.5,8161.82,7728.1,7311.87,6911.87,6526.95,6156.07,5798.34,5452.99,5119.9,4799.15,4490.82,4194.93,3911.49,3640.47,3381.74,3135.12,2900.39,2677.35,2465.77,2265.43,2076.1,1897.52,1729.45,1571.62,1423.77,1285.61,1156.85,1037.2,926.34,823.97,729.74,643.34,564.41,492.62,427.59,368.98,316.42,269.54,227.97,191.34,159.28,131.43,107.42,86.9,69.52,54.96,42.88,32.99,24.99,18.61,13.61,9.75 -selname,lnsp,z,t,u,v,w,q,o3 merge.grib ea5_2020_01_01_00.nc
 ```
 
-## Other meteorologial data sets
+## Other meteorological data sets
 
 * The MPTRAC model has also been tested with a number of other meteorological data sets.
-* The [Modern-Era Retrospective analysis for Research and Applications, Version 2](https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/) (MERRA-2) provides data beginning in 1980. It was introduced to replace the original MERRA dataset because of the advances made in the assimilation system that enable assimilation of modern hyperspectral radiance and microwave observations, along with GPS-Radio Occultation datasets. It also uses NASA's ozone profile observations that began in late 2004. Additional advances in both the GEOS model and the GSI assimilation system are included in MERRA-2. Spatial resolution remains about the same (about 50 km in the latitudinal direction) as in MERRA.
+* The [Modern-Era Retrospective analysis for Research and Applications, Version 2](https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/) (MERRA-2) provides data beginning in 1980. It was introduced to replace the original MERRA dataset because of the advances made in the assimilation system that enable assimilation of modern hyperspectral radiance and microwave observations, along with GPS-Radio Occultation datasets. It also uses NASA's ozone profile observations that began in late 2004. Additional advances in both the GEOS model and the GSI assimilation system are included in MERRA-2. The spatial resolution remains about the same (about 50 km in the latitudinal direction) as in MERRA.
 * The [NCEP/NCAR Reanalysis 1](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html) project is using a state-of-the-art analysis/forecast system to perform data assimilation using past data from 1948 to the present. A large subset of this data is available from PSL in its original 4 times daily format and as daily averages. However, the data from 1948-1957 is a little different, in the regular (non-Gaussian) gridded data. That data was done at 8 times daily in the model, because the inputs available in that era were available at 3Z, 9Z, 15Z, and 21Z, whereas the 4x daily data has been available at 0Z, 6Z, 12Z, and 18Z. These latter times were forecasted and the combined result for this early era is 8x daily. The local ingestion process took only the 0Z, 6Z, 12Z, and 18Z forecasted values, and thus only those were used to make the daily time series and monthly means here.
 * The [Global Forecast System (GFS)](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/global-forcast-system-gfs) is a weather forecast model produced by the National Centers for Environmental Prediction (NCEP). Dozens of atmospheric and land-soil variables are available through this dataset, from temperatures, winds, and precipitation to soil moisture and atmospheric ozone concentration. The entire globe is covered by the GFS at a base horizontal resolution of 18 miles (28 kilometers) between grid points, which is used by the operational forecasters who predict weather out to 16 days in the future. Horizontal resolution drops to 44 miles (70 kilometers) between grid point for forecasts between one week and two weeks.
 
-## Meteoloud data archive in JÃ¼lich
+## Meteoloud data archive in Jülich
 
-* ERA-Interim data files for usage with MPTRAC can be found in the Meteocloud data archive in JÃ¼lich:
+* ERA-Interim data files for usage with MPTRAC can be found in the Meteocloud data archive in Jülich:
 ```
     /p/fastdata/slmet/slmet111/met_data/ecmwf/era_interim/pressure_0.75deg
     /p/fastdata/slmet/slmet111/met_data/ecmwf/era_interim/grib_0.75deg
