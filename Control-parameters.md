@@ -1,6 +1,8 @@
 # Control parameters
 
-* The MPTRAC apps are controlled by means of a control parameter file or by specifying control parameters as command-line arguments.
+## Control parameter file
+
+* The MPTRAC apps are controlled by means of a control parameter file or by specifying control parameters as command line arguments.
 
 * A complete [list of control parameters](https://slcs-jsc.github.io/mptrac/structctl__t.html) can be found in the doxygen manual.
 
@@ -29,6 +31,8 @@ GRID_NY = 90
 * Note that whitespaces before and after the equal sign are mandatory!
 
 * Array index starts counting from zero, a[0], a[1], ..., like in C.
+
+## Command line arguments
 
 * Control parameters can also be specified via the command line:
 
