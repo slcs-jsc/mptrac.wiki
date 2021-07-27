@@ -8,7 +8,7 @@
 ```
     k(T) =A × exp (− E / RT)
 ```
-* 019) In category of termolecular reaction, it requires a inert component M (e.g. N2 and O2) to stabilize the excited intermediate.
+*  In category of termolecular reaction, it requires a inert component M (e.g. N2 and O2) to stabilize the excited intermediate.
 
 ```
     X + OH + M -> XOH + M
