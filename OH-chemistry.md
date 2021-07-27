@@ -4,13 +4,16 @@
 
 ## Introduction
 
-* Various species are decomposed by chemical reaction with OH, which causes a loss of the mass of the species over time:
+* Various species are decomposed by chemical reaction with OH, which causes a loss of the mass of the species over time. There are two types of reaction implemented in OH chemistry module. A control parameter oh_chem_reaction should be defined to choose a reaction type. Setting oh_chem_reaction to 2 means bimolecular reaction while oh_chem_reaction to 3 means termolecular reaction. In category of bimolecular reaction, the rate constant is expressed by Arrhenius formula:
+```
+    k(T) =A × exp (− E / RT)
+```
+* 019) In category of termolecular reaction, it requires a inert component M (e.g. N2 and O2) to stabilize the excited intermediate.
 
 ```
     X + OH + M -> XOH + M
 ```
-
-* The reaction rate k of this reaction is calculated from:
+* Therefore, the reaction rate shows a temperature and pressure dependence and changes smoothly between the low-pressure-limiting rate k0 and high-pressure-limiting rate ki. The reaction rate k of this reaction is calculated from:
 
 ```
     k = k0 * M / (1. + k0 * M / ki) * pow(0.6, 1. / (1. + c * c))
