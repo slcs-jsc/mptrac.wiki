@@ -8,6 +8,10 @@ These are the main references for citing the MPTRAC model in scientific publicat
 
 This is a list of selected papers in which MPTRAC was applied:
 
+* Cai, Z., Griessbach, S., and Hoffmann, L.: Improved estimation of volcanic SO2 injections from satellite observations and Lagrangian transport simulations: the 2019 Raikoke eruption, Atmos. Chem. Phys. Discuss. [preprint], https://doi.org/10.5194/acp-2021-874, in review, 2021.
+
+* Smoydzin, L. and Hoor, P.: Contribution of Asian emissions to upper tropospheric CO over the remote Pacific, Atmos. Chem. Phys. Discuss. [preprint], https://doi.org/10.5194/acp-2021-733, in review, 2021. 
+
 * Liu, M., Huang, Y., Hoffmann, L., Huang, C., Chen, P., Heng, Y.: High-Resolution Source Estimation of Volcanic Sulfur Dioxide Emissions Using Large-Scale Transport Simulations, in: Krzhizhanovskaya V.V. et al. (eds), Computational Science – ICCS 2020, ICCS 2020, Lecture Notes in Computer Science, vol 12139, Springer, https://doi.org/10.1007/978-3-030-50420-5_5, 2020.
 
 * Zhang, J., Wu, X., Bian, J., Xia, X., Bai, Z., Liu, Y., Cai, Z., Huo, J., Lyu, D., Aerosol variations in the upper troposphere and lower stratosphere over the Tibetan Plateau. Environ. Res. Lett., 15(9), 094068, 2020, https://iopscience.iop.org/article/10.1088/1748-9326/ab9b43.
