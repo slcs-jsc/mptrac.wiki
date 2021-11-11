@@ -8,6 +8,8 @@ These are the main references for citing the MPTRAC model in scientific publicat
 
 This is a list of selected papers in which MPTRAC was applied:
 
+* Hoffmann, L., Baumeister, P. F., Cai, Z., Clemens, J., Griessbach, S., Günther, G., Heng, Y. Liu, M., Haghighi Mood, K. Stein, O. Thomas, N., Vogel, B., Wu, X., and Zou. L., Massive-Parallel Trajectory Calculations version 2.2 (MPTRAC-2.2): Lagrangian transport simulations on Graphics Processing Units (GPUs), non-peer reviewed preprint submitted to EarthArXiv, https://doi.org/10.31223/X52S7M, 2021.
+
 * Cai, Z., Griessbach, S., and Hoffmann, L.: Improved estimation of volcanic SO2 injections from satellite observations and Lagrangian transport simulations: the 2019 Raikoke eruption, Atmos. Chem. Phys. Discuss. [preprint], https://doi.org/10.5194/acp-2021-874, in review, 2021.
 
 * Smoydzin, L. and Hoor, P.: Contribution of Asian emissions to upper tropospheric CO over the remote Pacific, Atmos. Chem. Phys. Discuss. [preprint], https://doi.org/10.5194/acp-2021-733, in review, 2021. 
