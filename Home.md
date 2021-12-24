@@ -9,3 +9,9 @@
 * [Doxygen manual](https://slcs-jsc.github.io/mptrac)
 
 * [References](References)
+
+## Links
+
+* [Data repository](https://datapub.fz-juelich.de/slcs/mptrac)
+
+* [Nightly builds](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds)
