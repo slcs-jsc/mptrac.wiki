@@ -103,6 +103,27 @@
     git log v1.1..v1.2 --oneline
 ```
 
+## Removing old files
+
+* Always test the procedures described below on a fresh copy of the repository!
+
+* Files can be removed completely from the git repository by means of `git-filter-repo`: https://github.com/newren/git-filter-repo
+
+* Analyze the current git repository:
+
+```
+    git filter-repo --analyze
+    cd .git/filter-repo/analysis/
+    ls
+```
+
+* Remove all files except for those that currently exist:
+
+```
+    git ls-files >../paths-i-want.txt
+    git filter-repo --paths-from-file ../paths-i-want.txt
+```
+
 ## Setup
 
 * Set user name and e-mail:
