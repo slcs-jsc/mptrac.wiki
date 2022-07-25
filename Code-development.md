@@ -15,7 +15,7 @@
 - For faster compilation, you can apply parallel compilation with make, e.g.:
 
 ```
-    make -j<nthreads>
+    make -j4
 ```
 
 - You can compile only a single binary, e.g.:
@@ -48,7 +48,7 @@
     make trac_test
 ```
 
-- If a test fails, please very carefully compare the test results with the reference data. The reference data should only be updated if the new test results are correct.
+- If a test fails, please carefully compare the test results with the reference data. The reference data should only be updated if the new test results are correct.
 
 - Use the `indent` tool on Linux to apply the given format style to the source code:
 
@@ -58,14 +58,14 @@
 
   Only use this, when the code was compiled correctly. You may have to repeat the ident command 2-3 times.
 
-- You can apply static code analysis to identify issues with the code:
+- You can apply static code analysis to try to automatically identify issues with the code:
 
 ```
     make cppcheck
     make lizard
 ```
 
-- You can run coverage analysis:
+- You can run coverage analysis to identify the parts of code which are covered by tests:
 
 ```
     make COV=1
@@ -74,16 +74,18 @@
 
   If you find parts of the code are not covered in the coverage analysis, please consider adding a test.
 
-- After checking in revised code in the GitHub repository, please check the GitHub Actions page to see whether the automatic tests were passed. Please also check the codacy and coverage websites to see the test results.
+- After pushing revised code to the GitHub repository, please check the GitHub Actions page to see whether the automatic tests were passed. 
 
-- On the following day, please see the nightly build website to see whether checks on the Juelich supercomputers passed.
+- Please also check the Codacy and Codecov websites to see the test results.
+
+- On the next day, please check the nightly build website to see whether checks on the Juelich supercomputers passed.
 
 ## Installation
 
-- To copy the executables from the source directory to a directory `DESTDIR` (default `../bin/`):
+- To copy the executables from the source directory to the directory `DESTDIR` (default `../bin/`):
 
 ```
-    make install DESTDIR=<install_path>
+    make install
 ```
 
 - To remove the executables from the installation directory:
@@ -92,7 +94,7 @@
     make uninstall
 ```
 
-- To create a zip file (distribution) of the current state of the repository, including the compiled binaries:
+- To create a zip file of the current state of the repository, including the compiled binaries:
 
 ```
     make dist
@@ -100,12 +102,12 @@
 
 ## Documenation
 
-- To recreate the doxygen documentation (HTML and pdf files):
+- To update the doxygen documentation (HTML and pdf files):
 
 ```
     make doc
 ```
 
-- Please update the GitHub wiki pages to describe the changes and new code.
+- Please update the GitHub wiki pages to describe any changes and new code.
 
 - Please update the README file as needed.
