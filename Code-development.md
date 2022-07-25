@@ -80,6 +80,18 @@
 
 - On the next day, please check the [nightly build website](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds) to see whether checks on the Juelich supercomputers passed.
 
+## Documentation
+
+- To update the [doxygen documentation](https://slcs-jsc.github.io/mptrac/) (HTML and pdf files):
+
+```
+    make doc
+```
+
+- Please update the [GitHub wiki pages](https://github.com/slcs-jsc/mptrac/wiki/) to describe any changes and new code.
+
+- Please update the [README file](https://github.com/slcs-jsc/mptrac/blob/master/README.md) as needed.
+
 ## Installation
 
 - To copy the executables from the source directory to the directory `DESTDIR` (default `../bin/`):
@@ -100,14 +112,26 @@
     make dist
 ```
 
-## Documentation
+## Releases
 
-- To update the [doxygen documentation](https://slcs-jsc.github.io/mptrac/) (HTML and pdf files):
+- To create a new release, first define a version tag (vX.Y)  in the local repository:
 
 ```
-    make doc
+    gitk
 ```
 
-- Please update the [GitHub wiki pages](https://github.com/slcs-jsc/mptrac/wiki/) to describe any changes and new code.
+- Next, push the local tags to the remote repository:
 
-- Please update the [README file](https://github.com/slcs-jsc/mptrac/blob/master/README.md) as needed.
+```
+    git push --tags
+```
+
+- Get a list of log messages from the previous to the current version of the code:
+
+```
+    git log v1.1..v1.2 --oneline
+```
+
+- Using the log messages for description, [draft a new release](https://github.com/slcs-jsc/mptrac/releases/new) on GitHub based on the new tag.
+
+- Check the [Zenodo the website](https://doi.org/10.5281/zenodo.4400597) to see whether the new release has been archived and received a DOI.
