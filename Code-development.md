@@ -12,7 +12,7 @@
     make clean
 ```
 
-- For faster compilation, you can apply parallel compilation with make, e.g.:
+- For faster compilation, you can apply parallel compilation with `make`, e.g.:
 
 ```
     make -j4
@@ -30,8 +30,6 @@
     make DEFINES="-DNP=100000" GPU=1 STATIC=0
 ```
 
-  You don't have to modify the Makefile in this case, which is helpful for scripting.
-
 ## Testing
 
 - Always run all the tests to check the revised code:
@@ -40,7 +38,7 @@
     make check
 ```
 
-  Please do not execute tests in parallel (option `-j` of `make`), you may overlook failed tests in this case.
+- Please do not execute tests in parallel (option `-j` of `make`), you may overlook failed tests in this case.
 
 - You can run only selected tests, e.g.:
 
@@ -56,29 +54,29 @@
     make indent
 ```
 
-  Only use this, when the code was compiled correctly. You may have to repeat the ident command 2-3 times.
+- Only use `indent`, when the code was compiled correctly. You may have to rerun the `indent` command 2-3 times to get proper results.
 
-- You can apply static code analysis to try to automatically identify issues with the code:
+- You can apply static code analysis to automatically identify potential issues with the code:
 
 ```
     make cppcheck
     make lizard
 ```
 
-- You can run coverage analysis to identify the parts of code which are covered by tests:
+- You can run a coverage analysis to identify the parts of code which are covered by tests:
 
 ```
     make COV=1
     make coverage
 ```
 
-  If you find parts of the code are not covered in the coverage analysis, please consider adding a test.
+- If you find parts of the code are not covered in the coverage analysis, please consider adding a new test.
 
-- After pushing revised code to the GitHub repository, please check the [GitHub Actions page](https://github.com/slcs-jsc/mptrac/actions) to see whether the automatic tests were passed. 
+- After pushing revised code to the GitHub repository, please check the [GitHub Actions page](https://github.com/slcs-jsc/mptrac/actions) to see whether the automatic tests were successfully passed.
 
 - Please also check the [Codacy](https://app.codacy.com/gh/slcs-jsc/mptrac?utm_source=github.com&utm_medium=referral&utm_content=slcs-jsc/mptrac&utm_campaign=Badge_Grade_Settings) and [Codecov](https://codecov.io/gh/slcs-jsc/mptrac) websites to see the test results.
 
-- On the next day, please check the [nightly build website](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds) to see whether checks on the Juelich supercomputers passed.
+- Please check the [nightly build website](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds) to see whether checks on the Juelich supercomputers passed (on the following day).
 
 ## Documentation
 
@@ -114,24 +112,26 @@
 
 ## Releases
 
-- To create a new release, first define a version tag (vX.Y)  in the local repository:
+- A new release of MPTRAC should typically be created every six months.
+
+- To create a new release, first define a version tag ("vX.Y")  in the local repository:
 
 ```
     gitk
 ```
 
-- Next, push the local tags to the remote repository:
+- Next, push the local tags to the remote repository om GitHub:
 
 ```
     git push --tags
 ```
 
-- Get a list of log messages from the previous to the current version of the code:
+- Get a list of short log messages from the previous to the current version of the code:
 
 ```
     git log v1.1..v1.2 --oneline
 ```
 
-- Using the log messages for description, [draft a new release](https://github.com/slcs-jsc/mptrac/releases/new) on GitHub based on the new tag.
+- Using the log messages, [draft a new release](https://github.com/slcs-jsc/mptrac/releases/new) on GitHub using the new tag.
 
 - Check the [Zenodo the website](https://doi.org/10.5281/zenodo.4400597) to see whether the new release has been archived and received a DOI.
