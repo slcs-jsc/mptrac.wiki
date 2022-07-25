@@ -76,11 +76,11 @@
 
 - Please also check the [Codacy](https://app.codacy.com/gh/slcs-jsc/mptrac?utm_source=github.com&utm_medium=referral&utm_content=slcs-jsc/mptrac&utm_campaign=Badge_Grade_Settings) and [Codecov](https://codecov.io/gh/slcs-jsc/mptrac) websites to see the test results.
 
-- Please check the [nightly build website](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds) to see whether checks on the Juelich supercomputers passed (on the following day).
+- Please check the [nightly build website](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds) to see whether checks on the Juelich supercomputers were passed.
 
 ## Documentation
 
-- To update the [doxygen documentation](https://slcs-jsc.github.io/mptrac/) (HTML and pdf files):
+- To update the [Doxygen documentation](https://slcs-jsc.github.io/mptrac/) (HTML and pdf files) from the source code:
 
 ```
     make doc
