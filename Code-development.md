@@ -92,7 +92,7 @@
     make uninstall
 ```
 
-- To create a zip-file of the current distribution, including the compiled binaries:
+- To create a zip file (distribution) of the current state of the repository, including the compiled binaries:
 
 ```
     make dist
@@ -106,6 +106,6 @@
     make doc
 ```
 
-- Please update the README file as needed.
+- Please update the GitHub wiki pages to describe the changes and new code.
 
-- Please update the GitHub wiki pages.
+- Please update the README file as needed.
