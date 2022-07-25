@@ -46,7 +46,7 @@
     make trac_test
 ```
 
-- If a test fails, please carefully compare the test results with the reference data. The reference data should only be updated if the new test results are correct.
+- If a test fails, please carefully compare the test results with the reference data. The Linux tool `xxdiff` might be used to compare test data and reference data number by number. The graphing utility `gnuplot` may be used to visualize any differences. The reference data of a test should only be updated if the new test results are considered correct.
 
 - Use the `indent` tool on Linux to apply the given format style to the source code:
 
