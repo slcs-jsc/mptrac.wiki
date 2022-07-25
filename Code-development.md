@@ -8,19 +8,27 @@
 
 - To remove old binaries, backup files, etc., and to clean the source code directory, use:
 
+```
     make clean
+```
 
 - For faster compilation, you can apply parallel compilation with make, e.g.:
 
+```
     make -j<nthreads>
+```
 
 - You can compile only a single binary, e.g.:
 
+```
     make trac
+```
 
 - You can modify the variables of the Makefile at the command line, e.g.:
 
+```
     make DEFINES="-DNP=100000" GPU=1 STATIC=0
+```
 
   You don't have to modify the Makefile in this case, which is helpful for scripting.
 
@@ -28,31 +36,41 @@
 
 - Always run all the tests to check the revised code:
 
+```
     make check
+```
 
   Please do not execute tests in parallel (option `-j` of `make`), you may overlook failed tests in this case.
 
 - You can run only selected tests, e.g.:
 
+```
     make trac_test
+```
 
 - If a test fails, please very carefully compare the test results with the reference data. The reference data should only be updated if the new test results are correct.
 
 - Use the `indent` tool on Linux to apply the given format style to the source code:
 
+```
     make indent
+```
 
   Only use this, when the code was compiled correctly. You may have to repeat the ident command 2-3 times.
 
 - You can apply static code analysis to identify issues with the code:
 
+```
     make cppcheck
     make lizard
+```
 
 - You can run coverage analysis:
 
+```
     make COV=1
     make coverage
+```
 
   If you find parts of the code are not covered in the coverage analysis, please consider adding a test.
 
@@ -64,23 +82,30 @@
 
 - To copy the executables from the source directory to a directory `DESTDIR` (default `../bin/`):
 
+```
     make install DESTDIR=<install_path>
+```
 
 - To remove the executables from the installation directory:
 
+```
     make uninstall
+```
 
 - To create a zip-file of the current distribution, including the compiled binaries:
 
+```
     make dist
+```
 
 ## Documenation
 
 - To recreate the doxygen documentation (HTML and pdf files):
 
+```
     make doc
+```
 
 - Please update the README file as needed.
 
 - Please update the GitHub wiki pages.
-
