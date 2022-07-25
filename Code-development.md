@@ -74,11 +74,11 @@
 
   If you find parts of the code are not covered in the coverage analysis, please consider adding a test.
 
-- After pushing revised code to the GitHub repository, please check the GitHub Actions page to see whether the automatic tests were passed. 
+- After pushing revised code to the GitHub repository, please check the [GitHub Actions page](https://github.com/slcs-jsc/mptrac/actions) to see whether the automatic tests were passed. 
 
-- Please also check the Codacy and Codecov websites to see the test results.
+- Please also check the [Codacy](https://app.codacy.com/gh/slcs-jsc/mptrac?utm_source=github.com&utm_medium=referral&utm_content=slcs-jsc/mptrac&utm_campaign=Badge_Grade_Settings) and [Codecov](https://codecov.io/gh/slcs-jsc/mptrac) websites to see the test results.
 
-- On the next day, please check the nightly build website to see whether checks on the Juelich supercomputers passed.
+- On the next day, please check the [nightly build website](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds) to see whether checks on the Juelich supercomputers passed.
 
 ## Installation
 
@@ -100,14 +100,14 @@
     make dist
 ```
 
-## Documenation
+## Documentation
 
-- To update the doxygen documentation (HTML and pdf files):
+- To update the [doxygen documentation](https://slcs-jsc.github.io/mptrac/) (HTML and pdf files):
 
 ```
     make doc
 ```
 
-- Please update the GitHub wiki pages to describe any changes and new code.
+- Please update the [GitHub wiki pages](https://github.com/slcs-jsc/mptrac/wiki/) to describe any changes and new code.
 
-- Please update the README file as needed.
+- Please update the [README file](https://github.com/slcs-jsc/mptrac/blob/master/README.md) as needed.
