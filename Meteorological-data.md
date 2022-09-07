@@ -8,7 +8,7 @@
      <basename>_<YYYY>_<MM>_<DD>_<HH>.nc
 ```
 * At a minimum, MPTRAC needs temperature (T), zonal wind (U), meridional wind (V), and vertical velocity (W). Additionally, many applications need specific humidity (Q), ozone (O3), cloud liquid water content (CLWC), and cloud ice water content (CIWC).
-* It is also necessary to download the surface pressure (PS or LNSP) and the surface geopotential height (Z). Optinally, surface temperature (T2M) and winds (U10M, V10M) are read in.
+* It is also necessary to download the surface pressure (PS or LNSP) and the surface geopotential height (Z). Optionally, surface temperature (T2M) and winds (U10M, V10M) are read in.
 * It is possible to provide meteo data on model levels rather than pressure levels. In this case, pressure (PL) on model levels is required as an additional input variable in order to perform a vertical interpolation from model levels to pressure levels.
 * See the example/meteo/ directory in the MPTRAC repository for an example of the meteo data netCDF files.
 
