@@ -53,4 +53,4 @@
 
 ## MeteoCloud data archive in Jülich
 
-* For registered users and collaboration partners at the Jülich Supercomputing Centre, Germany, a number of meteorological data sets are readily available for MPTRAC in netCDF file format. The data sets are stored in the [MeteoCloud](https://datapub.fz-juelich.de/slcs/meteocloud) data archive in Jülich. Please contact us in order to inquire about getting access to the data.
+* For registered users and collaboration partners at the Jülich Supercomputing Centre, Germany, a number of meteorological data sets are readily available for MPTRAC in netCDF file format. The data sets are stored in the [MeteoCloud data archive](https://datapub.fz-juelich.de/slcs/meteocloud) in Jülich. Please contact us in order to inquire about getting access to the data.
