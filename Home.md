@@ -12,8 +12,8 @@
 
 ## Links
 
+* [Nightly builds](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds)
+
 * [MPTRAC data repository](https://datapub.fz-juelich.de/slcs/mptrac)
 
 * [Tropopause data repository](https://datapub.fz-juelich.de/slcs/tropopause)
-
-* [Nightly builds](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds)
