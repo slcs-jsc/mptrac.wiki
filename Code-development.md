@@ -112,7 +112,7 @@
 
 ## Releases
 
-- A new release of MPTRAC should typically be created every six months.
+- A new release of MPTRAC is typically created every six months.
 
 - To create a new release, first define a version tag ("vX.Y")  in the local repository:
 
@@ -120,7 +120,7 @@
     gitk
 ```
 
-- Next, push the local tags to the remote repository om GitHub:
+- Next, push the local tags to the remote repository on GitHub:
 
 ```
     git push --tags
@@ -132,6 +132,6 @@
     git log v1.1..v1.2 --oneline
 ```
 
-- Using the log messages, [draft a new release](https://github.com/slcs-jsc/mptrac/releases/new) on GitHub using the new tag.
+- Using the log messages, [draft a new release](https://github.com/slcs-jsc/mptrac/releases/new) on GitHub using the newly created tag.
 
-- Check the [Zenodo the website](https://doi.org/10.5281/zenodo.4400597) to see whether the new release has been archived and received a DOI.
+- Check the [Zenodo the website](https://doi.org/10.5281/zenodo.4400597) to publish the new release and to receive a DOI.
