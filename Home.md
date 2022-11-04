@@ -2,18 +2,22 @@
 
 * This wiki provides information for new users and developers of the MPTRAC Lagrangian particle dispersion model.
 
+* Please note that most of the documentation has been moved to the new [user manual](http://mptrac.readthedocs.io/).
+
 ## Documentation
 
 * [README file](https://github.com/slcs-jsc/mptrac/blob/master/README.md)
 
+* [User manual](http://mptrac.readthedocs.io/)
+
 * [Doxygen manual](https://slcs-jsc.github.io/mptrac)
 
-* [References](References)
-
 ## Links
-
-* [Nightly builds](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds)
 
 * [MPTRAC data repository](https://datapub.fz-juelich.de/slcs/mptrac)
 
 * [Tropopause data repository](https://datapub.fz-juelich.de/slcs/tropopause)
+
+* [Nightly builds](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds)
+
+* [ESM buildbot](https://esm-buildbot.fz-juelich.de) (internal)
