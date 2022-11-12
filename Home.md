@@ -8,6 +8,8 @@
 
 * [README file](https://github.com/slcs-jsc/mptrac/blob/master/README.md)
 
+* [Reference paper](https://doi.org/10.5194/gmd-15-2731-2022)
+
 * [User manual](http://mptrac.readthedocs.io/)
 
 * [Doxygen manual](https://slcs-jsc.github.io/mptrac)
