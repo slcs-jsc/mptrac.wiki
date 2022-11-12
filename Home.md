@@ -14,6 +14,8 @@
 
 * [Doxygen manual](https://slcs-jsc.github.io/mptrac)
 
+* [License](https://github.com/slcs-jsc/mptrac/blob/master/COPYING)
+
 ## Links
 
 * [MPTRAC data repository](https://datapub.fz-juelich.de/slcs/mptrac)
