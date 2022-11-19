@@ -22,6 +22,6 @@
 
 * [Tropopause data repository](https://datapub.fz-juelich.de/slcs/tropopause)
 
-* [Nightly builds on Jülich HPC systems](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds)
+* [Nightly builds](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds)
 
 * [ESM buildbot](https://esm-buildbot.fz-juelich.de) (internal)
