@@ -12,7 +12,7 @@
 
 * [User manual](http://mptrac.readthedocs.io/)
 
-* [Doxygen manual](https://slcs-jsc.github.io/mptrac)
+* [Doxygen manual](https://slcs-jsc.github.io/mptrac/doxygen)
 
 * [License](https://github.com/slcs-jsc/mptrac/blob/master/COPYING)
 
