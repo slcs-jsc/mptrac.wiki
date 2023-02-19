@@ -10,7 +10,7 @@
 
 * [Reference paper](https://doi.org/10.5194/gmd-15-2731-2022)
 
-* [User manual](http://mptrac.readthedocs.io/)
+* [User manual](https://slcs-jsc.github.io/mptrac/)
 
 * [Doxygen manual](https://slcs-jsc.github.io/mptrac/doxygen)
 
