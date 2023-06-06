@@ -18,9 +18,9 @@
 
 ## Links
 
-* [MPTRAC Rocket.Chat channel](https://chat.fz-juelich.de/channel/mptrac) (internal)
+* [MPTRAC chat channel](https://chat.fz-juelich.de/channel/mptrac) (internal)
 
-* [MPTRAC User and Developer Meeting](https://iffmd.fz-juelich.de/s/7EQXSZTDy#) (internal)
+* [MPTRAC user and developer meeting](https://iffmd.fz-juelich.de/s/7EQXSZTDy#) (internal)
 
 * [MPTRAC data repository](https://datapub.fz-juelich.de/slcs/mptrac)
 
