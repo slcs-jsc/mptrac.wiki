@@ -18,6 +18,10 @@
 
 ## Links
 
+* [MPTRAC rocketchat channel](https://chat.fz-juelich.de/channel/mptrac) (internal)
+
+* [MPTRAC user and developer meeting](https://iffmd.fz-juelich.de/s/7EQXSZTDy#) (internal)
+
 * [MPTRAC data repository](https://datapub.fz-juelich.de/slcs/mptrac)
 
 * [Tropopause data repository](https://datapub.fz-juelich.de/slcs/tropopause)
