@@ -18,6 +18,8 @@
 
 ## Links
 
+* [Helmholtz Research Software Directory](https://helmholtz.software/software/mptrac)
+
 * [MPTRAC chat channel](https://chat.fz-juelich.de/channel/mptrac) (internal)
 
 * [MPTRAC user and developer meeting](https://iffmd.fz-juelich.de/s/7EQXSZTDy#) (internal)
