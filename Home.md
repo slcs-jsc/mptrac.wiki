@@ -20,11 +20,11 @@
 
 * [Helmholtz Research Software Directory](https://helmholtz.software/software/mptrac)
 
-* [MPTRAC chat channel](https://chat.fz-juelich.de/channel/mptrac) (internal)
+* [Rocket.Chat channel](https://chat.fz-juelich.de/channel/mptrac) (internal)
 
-* [MPTRAC user and developer meeting](https://iffmd.fz-juelich.de/s/7EQXSZTDy#) (internal)
+* [User and developer meeting](https://iffmd.fz-juelich.de/s/7EQXSZTDy#)
 
-* [MPTRAC data repository](https://datapub.fz-juelich.de/slcs/mptrac)
+* [Data repository](https://datapub.fz-juelich.de/slcs/mptrac)
 
 * [Tropopause data repository](https://datapub.fz-juelich.de/slcs/tropopause)
 
