@@ -22,8 +22,6 @@
 
 * [Rocket.Chat channel](https://chat.fz-juelich.de/channel/mptrac) (internal)
 
-* [User and developer meeting](https://iffmd.fz-juelich.de/s/7EQXSZTDy#)
-
 * [Data repository](https://datapub.fz-juelich.de/slcs/mptrac)
 
 * [Nightly builds](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds)
