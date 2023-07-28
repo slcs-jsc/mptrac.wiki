@@ -1,6 +1,6 @@
 # Welcome to the MPTRAC wiki!
 
-* This wiki collects information for users and developers of the MPTRAC Lagrangian particle dispersion model.
+* This wiki provides information for users and developers of the MPTRAC Lagrangian particle dispersion model.
 
 ## Documentation
 
