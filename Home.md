@@ -22,8 +22,8 @@
 
 * [Rocket.Chat channel](https://chat.fz-juelich.de/channel/mptrac) (internal)
 
-* [ESM Buildbot](https://esm-buildbot.fz-juelich.de) (internal)
-
 * [Data repository](https://datapub.fz-juelich.de/slcs/mptrac)
 
 * [Nightly builds](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds)
+
+* [ESM Buildbot](https://esm-buildbot.fz-juelich.de) (internal)
