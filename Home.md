@@ -14,6 +14,14 @@
 
 * [Other references](https://slcs-jsc.github.io/mptrac/references)
 
+* [Citation file](https://github.com/slcs-jsc/mptrac/blob/master/CITATION.cff)
+
+* [Code of conduct](https://github.com/slcs-jsc/mptrac/blob/master/CODE_OF_CONDUCT.md)
+
+* [Contributing guidelines](https://github.com/slcs-jsc/mptrac/blob/master/CONTRIBUTING.md)
+
+* [Software dependencies](https://github.com/slcs-jsc/mptrac/blob/master/dependencies.md)
+
 * [License](https://github.com/slcs-jsc/mptrac/blob/master/COPYING)
 
 ## Links
@@ -22,7 +30,11 @@
 
 * [Rocket.Chat channel](https://chat.fz-juelich.de/channel/mptrac) (internal)
 
-* [Data repository](https://datapub.fz-juelich.de/slcs/mptrac)
+* [User and developer meeting](https://iffmd.fz-juelich.de/s/7EQXSZTDy#) (internal)
+
+* [MPTRAC data repository](https://datapub.fz-juelich.de/slcs/mptrac)
+
+* [Tropopause data repository](https://datapub.fz-juelich.de/slcs/tropopause)
 
 * [Nightly builds](https://datapub.fz-juelich.de/slcs/mptrac/nightly_builds)
 
