@@ -28,6 +28,8 @@
 
 * [Helmholtz Research Software Directory](https://helmholtz.software/software/mptrac)
 
+* [AI documentation](https://www.deepwiki.com/slcs-jsc/mptrac)
+
 * [Rocket.Chat channel](https://chat.fz-juelich.de/channel/mptrac) (internal)
 
 * [User and developer meeting](https://iffmd.fz-juelich.de/s/7EQXSZTDy#) (internal)
